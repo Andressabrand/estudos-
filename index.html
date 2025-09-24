@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Moedas</title>
+</head>
+
+<body>
+    <h1>CONVERSOR DE MOEDA</h1>
+    <input placeholder="Valor Real" type="number"> <button onclick=converterReal()>clique para converter</button>
+</body>
+
+<script>
+    const valorReal = document.querySelector("input")
+
+    function converterReal() {
+
+        const valorConvertido = valorReal.value / 5
+        alert(`O valor convertido é de ${valorConvertido} de dolares`)
+
+    }
+
+
+
+
+</script>
+
+</html>
